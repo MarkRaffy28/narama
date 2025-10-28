@@ -1,0 +1,201 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Orbitron:wght@400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins";
+}
+
+body {
+    position: relative;
+    background-color: black;
+    height: 100vh;
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('https://miro.medium.com/v2/resize:fit:1200/1*6Jp3vJWe7VFlFHZ9WhSJng.jpeg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    filter: blur(3px);
+    opacity: 0.5; 
+    z-index: -99;
+}
+
+/*NAVIGATION*/
+.navbar {
+    background-color: maroon;
+}
+
+.navbar-brand img {
+    height: 40px;
+    border-radius: 50%;
+}
+
+.nav-link {
+    color: gold;
+    transition: all ease-in-out 0.2s;
+}
+.nav-link.active {
+    color: lime;
+    font-weight: bold;
+    font-size: large;
+}
+.nav-link:hover {
+    font-weight: bold;
+    color: lime;
+}
+
+/*FOOTER*/
+footer {
+    background-color: maroon;
+    padding: 5px;
+    display: flex;
+    justify-content: space-evenly;       
+    align-items: center; 
+    gap: 10px;
+}
+
+footer h6 {
+    margin-bottom: 3px;
+    color: gold;
+}
+footer a {
+    text-decoration: none;
+    font-size: 0.9rem;
+    color: whitesmoke;  
+    transition: all 0.3s ease-in-out;
+}
+footer :not(#visit-us-block) div a:hover {
+    color: lime;
+}
+
+#visit-us-block {
+    margin-bottom: auto;
+}
+#visit-us-block div {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 25px;
+    margin-left: 20px;
+    color: whitesmoke;
+}
+#visit-us-block div i {
+    font-size: 2rem;
+}
+
+#copyright-block p {
+    color: gold;
+}
+
+#contact-us-block div {
+    display: flex;
+    flex-direction: column;
+    margin-left: 20px;
+}
+#contact-us-block div i {
+    margin-right: 2px;
+}
+
+#legal-block {
+    text-align: center;
+    margin-bottom: auto;
+}
+#legal-block div {
+    display: flex;
+    flex-direction: column;
+}
+#legal-block div i {
+    margin-right: 2px;
+}
+
+/* */
+.fa-facebook:hover {color: #3b5998}
+.fa-instagram:hover {color: #E1306C}
+.fa-tiktok:hover {color: #000000}
+.fa-telegram:hover {color: #0088CC}
+.fa-youtube:hover {color: #FF0000}
+/* */
+
+#logo-text {
+    color: whitesmoke;
+}
+
+#password {
+    position: relative;
+}
+
+i.eye {
+    position: absolute;
+    top: 50%;
+    right: 50px;
+    transform: translateY(-50%);
+}
+
+th {
+    text-align: center;
+    background-color: white;
+}
+  
+table {
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.borrow-book-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    grid-auto-rows: 300px;
+    gap: 20px;
+}
+
+.book-image {
+    width: 100%;
+    height: 80%;
+    overflow: hidden;
+}
+
+.book-image img {
+    max-width: 100%;
+    width: auto;
+    height: 100%;
+    margin: 0 auto;
+    object-fit: cover;
+    display: block;
+    border: 2px solid black;
+}
+
+/**/
+#book-information {
+    position: relative;
+    display: flex;
+    gap: 10px;
+}
+
+.book-item {
+    transition: all ease-in-out 0.2s;
+}
+.book-item:hover {
+    transform: scale(1.05);
+}
+
+#book-information th {
+    text-align: left;
+}
+
+#book-information > :nth-child(1) img {
+    width: 300px;
+}
+
+#book-information :has(td, th) {
+    vertical-align: middle;
+}
+
